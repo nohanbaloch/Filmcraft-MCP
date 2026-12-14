@@ -45,9 +45,9 @@ Example Antigravity `mcp_config.json` entry:
   "mcpServers": {
     "filmcraft": {
       "command": "node",
-      "args": ["c:\\Workspace\\Filmcraft-mcp\\build\\index.js"],
+      "args": ["/path/to/Filmcraft-MCP/build/index.js"],
       "env": {
-        "FILMCRAFT_DATA_DIR": "c:\\Workspace\\Filmcraft-mcp\\.filmcraft"
+        "FILMCRAFT_DATA_DIR": "/path/to/Filmcraft-MCP/.filmcraft"
       }
     }
   }
