@@ -1,0 +1,23 @@
+{
+  "name": "filmcraft-mcp",
+  "version": "1.0.0",
+  "description": "MCP server for screenwriting and film pre-production (scripts, scene breakdowns, shot lists, storyboards, call sheets)",
+  "type": "module",
+  "main": "build/index.js",
+  "bin": {
+    "filmcraft-mcp": "build/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node build/index.js",
+    "test": "tsc && node --test build/test/*.test.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.0",
+    "zod": "^3.25.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.8.0"
+  }
+}
